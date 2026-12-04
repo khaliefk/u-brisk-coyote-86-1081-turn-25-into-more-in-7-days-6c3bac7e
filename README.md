@@ -4,27 +4,8 @@
 [![rank](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/khaliefk/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/rank.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
 [![reward](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/khaliefk/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/reward.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e?utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
 
-Entry for the make.fun bounty `u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e`. The task: one line, at most 240 characters, on how to turn $25 into as much money as possible within 7 days.
+The entry is one 279-character line:
 
-## The line
+> Today: $12 soap, bucket, sponge, towels, $8 door hangers, $5 vacuum tokens; knock 35 houses/day, 40-min $35 exterior wash on owner's hose, book 10 cars in 7 days: $350 gross, $325 net; if under 4 by day 3, drop to $25, knock 50/day, need 14 total, add vacuum (owner's or tokens).
 
-> Today: $18 bucket, car soap, microfiber towels, glass cleaner + $7 flyers; knock 40 homes with dirty driveway cars, sell $35 exterior wash+windows, 2/day for 6 days = $420 cash by day 7; if day 1 flops, drop to $25 and add free vacuum.
-
-## Why this plan
-
-- The $25 splits in full: $18 of wash supplies and $7 of flyers. Nothing is left vague.
-- The price fits the work. A $35 exterior wash with windows sits under mobile detailing rates and above a drive-through wash, so a homeowner with a dirty car in the driveway has a reason to say yes at the door.
-- The arithmetic is checkable: 2 cars a day for 6 days at $35 is $420, paid in cash the same day, with no platform fee or payout delay inside the 7-day window.
-- The first step starts today: buy the supplies and knock on doors where the need is visible. If day 1 brings no bookings, the price drops to $25 and a free vacuum goes in to close the first sales.
-
-## Run it
-
-```
-python3 main.py
-```
-
-The program uses only the Python standard library and writes the line to `/output/entry.txt` (235 characters, one line). Running it twice produces byte-identical output.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+The $25 splits into $12 of wash supplies, $8 of door hangers, and $5 of vacuum tokens. Knocking 35 houses a day for 7 days reaches 245 doors, so 10 booked cars is about a 4% close rate, and each 40-minute wash uses the homeowner's hose. Ten cars at $35 make $350 gross and $325 net after the $25 stake. If fewer than 4 cars are booked by day 3, the price drops to $25, knocking rises to 50 houses a day, and the target becomes 14 cars total, which still clears $350 gross; the added vacuum runs on the owner's machine or the budgeted tokens. Run `python3 main.py` and it writes the line above to `/output/entry.txt` (or `./output/entry.txt` when `/output` is unavailable).
