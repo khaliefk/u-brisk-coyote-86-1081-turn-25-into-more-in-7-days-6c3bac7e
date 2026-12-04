@@ -2,15 +2,16 @@
 
 import os
 
-# Budget: 12 + 8 + 5 = 25. Main plan: 35 knocks/day x 7 = 245 doors,
-# 10 cars = about 4% close rate, 10 x $35 = $350 gross, $325 net.
-# Fallback at $25 needs 14 cars total to still clear $350 gross.
+# Budget: 17 + 8 = 25. Main plan: 35 knocks/day x 7 = 245 doors,
+# 7 paid washes = 2.86% close rate, 7 x $35 = $245 gross, $220 net.
+# Fallback switches channel to daily Nextdoor posts at $25 and needs
+# 6 more paid washes (floor $150 gross even if day 3 ends at zero).
 LINE = (
-    "Today: $12 soap, bucket, sponge, towels, $8 door hangers, $5 vacuum tokens; "
-    "knock 35 houses/day, 40-min $35 exterior wash on owner's hose, "
-    "book 10 cars in 7 days: $350 gross, $325 net; "
-    "if under 4 by day 3, drop to $25, knock 50/day, need 14 total, "
-    "add vacuum (owner's or tokens)."
+    "Day 1: $17 wash kit, $8 DIY hangers+marker; "
+    "knock 35/day eve/weekends, dirty driveway cars, hangers if out; "
+    "$35 wash-now, their hose, cash on spot; "
+    "7 by day 7=$245; "
+    "if <3 by day 3: $25 wash+glass wipe, post Nextdoor daily, 6 more paid."
 )
 
 
